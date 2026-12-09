@@ -1,0 +1,6 @@
+# Serve at https://example.com/.well-known/security.txt (RFC 9116). Expires must be < 1 year ahead.
+Contact: mailto:security@example.com
+Expires: 2099-12-31T23:59:59.000Z
+Preferred-Languages: en
+Canonical: https://example.com/.well-known/security.txt
+Policy: https://example.com/security-policy
