@@ -1,0 +1,7 @@
+[
+  {"id": "VULN-001", "asset": "public-api-gateway", "cve": "CVE-2021-44228", "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H", "exposure": "internet", "criticality": "high"},
+  {"id": "VULN-002", "asset": "internal-wiki", "cve": "CVE-2023-0001", "cvss_score": 7.5, "exposure": "internal", "criticality": "medium", "epss": 0.02},
+  {"id": "VULN-003", "asset": "build-runner", "cve": "CVE-2023-0002", "cvss_score": 9.8, "exposure": "internal", "criticality": "high", "compensating_control": true},
+  {"id": "VULN-004", "asset": "marketing-site", "cve": "CVE-2023-0003", "cvss_score": 5.3, "exposure": "internet", "criticality": "low", "epss": 0.01},
+  {"id": "VULN-005", "asset": "legacy-batch", "cve": "CVE-2023-0004", "cvss_score": 8.1, "exposure": "internal", "criticality": "medium", "fix_available": false, "epss": 0.6}
+]
